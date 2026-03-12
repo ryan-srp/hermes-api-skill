@@ -1,0 +1,13 @@
+{
+  "name": "hermes-api-skill",
+  "owner": {
+    "name": "ryan-srp"
+  },
+  "plugins": [
+    {
+      "name": "hermes-api-skill",
+      "source": ".",
+      "description": "Amazon seller analytics with Hermes API V2 — market assessment, product research, competitor analysis"
+    }
+  ]
+}

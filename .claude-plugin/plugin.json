@@ -1,0 +1,11 @@
+{
+  "name": "hermes-api-skill",
+  "description": "Amazon seller analytics with Hermes API V2 — market assessment, product research, competitor analysis",
+  "version": "1.0.0",
+  "author": {
+    "name": "ryan-srp"
+  },
+  "homepage": "https://hermes.yesy.dev/api-docs",
+  "license": "MIT",
+  "keywords": ["amazon", "seller", "analytics", "hermes", "market-research", "competitor-analysis"]
+}
